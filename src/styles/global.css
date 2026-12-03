@@ -335,6 +335,11 @@ table { border-collapse: collapse; width: 100%; }
 /* Cards */
 .sector-cards { display: grid; gap: 12px; }
 @media (min-width: 768px) { .sector-cards { grid-template-columns: repeat(3, 1fr); gap: var(--gap); } }
+.industries { display: grid; gap: 16px; margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--line); }
+.industries ul { display: flex; flex-wrap: wrap; gap: 8px; }
+.industries li { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: var(--r); border: 1px solid var(--line); }
+.industries li:has(a) { padding: 0; }
+.industries a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; text-decoration: underline; text-underline-offset: 3px; }
 .sector-card { position: relative; display: block; color: var(--white); border-radius: var(--r); overflow: hidden; }
 .sector-card .media { aspect-ratio: 4 / 5; border-radius: var(--r); }
 @media (max-width: 767px) { .sector-card .media { aspect-ratio: 4 / 3.6; } }
