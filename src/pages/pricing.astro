@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Arrow from '../components/Arrow.astro';
 import Headline from '../components/Headline.astro';
 import Faq from '../components/Faq.astro';
-import { packages, everyPackage, care, tools, toolChecklist, addons, pricingFaqs, site } from '../data/site';
+import { packages, everyPackage, care, tools, toolChecklist, addons, pricingFaqs, site, guarantee } from '../data/site';
 const usd = (n: number) => `US$${n.toLocaleString('en-US')}`;
 const rows: { label: string; key: 'pages' | 'for' | 'copy' | 'form' | 'booking' | 'gbp' | 'seo' | 'delivery' | 'revisions' }[] = [
   { label: 'Pages', key: 'pages' },
@@ -65,6 +65,11 @@ const schema = [
             <a class:list={['btn', p.key === 'growth' && 'btn-white']} href={`/book?package=${p.key}`} data-track="cta_book">Book a call <Arrow /></a>
           </article>
         ))}
+      </div>
+
+      <div class="guarantee mt-32 reveal">
+        <p class="h4">{guarantee.title}</p>
+        <p class="muted">{guarantee.text}</p>
       </div>
 
       <div class="mt-64 reveal">

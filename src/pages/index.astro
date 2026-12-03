@@ -7,7 +7,7 @@ import CaseCard from '../components/CaseCard.astro';
 import PackageCards from '../components/PackageCards.astro';
 import ProcessSchematic from '../components/ProcessSchematic.astro';
 import DoorSchematic from '../components/DoorSchematic.astro';
-import { sectors, cases, included, process } from '../data/site';
+import { sectors, cases, included, process, guarantee } from '../data/site';
 ---
 <Base
   title="Hitch Studio | Websites for businesses with a front door"
@@ -162,6 +162,10 @@ import { sectors, cases, included, process } from '../data/site';
         <p class="body-l muted reveal">Three websites. No hourly billing, no surprise invoices. Every build includes 12 months of care.</p>
       </div>
       <PackageCards popular="growth" />
+      <div class="guarantee mt-32 reveal">
+        <p class="h4">{guarantee.title}</p>
+        <p class="muted">{guarantee.text}</p>
+      </div>
     </div>
   </section>
 

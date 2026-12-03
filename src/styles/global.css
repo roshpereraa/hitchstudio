@@ -380,6 +380,7 @@ table { border-collapse: collapse; width: 100%; }
 /* Package cards */
 .pkg-cards { display: grid; gap: 12px; }
 @media (min-width: 900px) { .pkg-cards { grid-template-columns: repeat(3, 1fr); gap: var(--gap); } }
+.guarantee { display: grid; gap: 8px; padding: 20px 24px; border: 1px solid var(--line-strong); border-radius: var(--r); max-width: 760px; }
 .pkg {
   position: relative; display: flex; flex-direction: column; gap: 24px;
   padding: 28px; border-radius: var(--r); background: var(--white); border: 1px solid var(--line);

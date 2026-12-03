@@ -81,6 +81,12 @@ export const packages = [
   },
 ] as const;
 
+// Money-back guarantee, shown on the homepage and /pricing.
+export const guarantee = {
+  title: 'Live on time, or your deposit back.',
+  text: "If we miss your package's delivery date, we refund your deposit in full. Delivery runs in working days from your content call, so time spent waiting on your content doesn't count.",
+};
+
 export const everyPackage = [
   'Domain connection and SSL',
   'Analytics set up and tested',
